@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="dependancyinjection" />
+        <module name="First" />
+        <module name="route" />
+        <module name="Ganesh" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="First" options="-parameters" />
+      <module name="Ganesh" options="-parameters" />
+      <module name="dependancyinjection" options="-parameters" />
+      <module name="route" options="-parameters" />
+    </option>
+  </component>
+</project>
